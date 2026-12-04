@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>براندات المتاجر</title>
+<style>
+:root{--ink:#251f21;--ink2:#585254;--line:#eae9ea;--teal:#2f7f6d;--raised:#f4efec}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif;color:var(--ink);background:#fff}
+main{max-width:1040px;margin:0 auto;padding:24px}
+h1{font-size:28px;margin:0 0 6px}.sub{color:var(--ink2);margin:0 0 4px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+button,.btn{font:inherit;border:1px solid var(--line);background:#fff;border-radius:6px;padding:10px 14px;min-height:44px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+button.on,.btn.wa{background:#251f21;color:#fff;border-color:#251f21}
+.btn.wa.again{background:#fff;color:var(--ink)}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:768px){.grid{grid-template-columns:1fr 1fr}}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+.card.done{background:var(--raised)}
+.top{display:flex;justify-content:space-between;gap:8px}.name{font-weight:600;font-size:17px}
+.pill{font-size:12px;color:var(--teal);font-weight:600}.pill.todo{color:var(--ink2)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+a.store{color:var(--ink);font-size:14px}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--raised);padding:12px;border-radius:8px;font:inherit;font-size:13px;margin:0 0 8px}
+.link{border:0;background:none;color:var(--ink2);padding:6px 0;min-height:36px;text-align:start}
+textarea{width:100%;min-height:70px;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px}
+.small{color:var(--ink2);font-size:13px}
+</style></head><body><main>
+<h1>براندات المتاجر</h1>
+<p class="sub" id="count"></p>
+<p class="sub">دوس ابعت واتساب، ابعت الرسالة من واتساب، وبعدين دوس تم التواصل. مفيش حاجة بتتبعت من الصفحة.</p>
+<div class="bar" id="filters"></div>
+<div class="grid" id="list"></div>
+<h2 style="margin-top:32px;font-size:21px">نسخة احتياطية</h2>
+<p class="small">العلامات محفوظة على المتصفح ده بس. انسخ النص وخليه معاك، ولو فتحت من جهاز تاني الصقه تحت.</p>
+<pre id="exp"></pre><button id="cp">انسخ العلامات</button>
+<p><textarea id="imp" placeholder="الصق النص هنا"></textarea></p>
+<button id="doimp">استيراد</button> <span class="small" id="impmsg"></span>
+</main>
+<script>
+const BASE='https://usama-rabie-dev.github.io/', PORT='https://usamarabie.github.io/Portfolio/', KEY='brands-contacted.v1';
+let brands=[], filter='all', open={}, undo={};
+let contacted={};
+try{contacted=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){contacted={}}
+const save=()=>localStorage.setItem(KEY,JSON.stringify(contacted));
+const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});
+const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+const url=b=>BASE+b.slug+'/';
+function msg(b){const u=url(b),v=hash(b.slug)%3;return [
+`السلام عليكم ${b.name}\nانا المهندس أسامة ربيع مطور مواقع وتطبيقات\nمتابع ${b.hook} وشغلكم عجبني جدا\nفعملت لكم نموذج متجر الكتروني بالشكل اللي يناسب البراند\n${u}\nلو عجبكم اظبطه باسمكم ويستقبل الطلبات على واتساب وكمان اعمل رد تلقائي على العملاء\nولو حابين نتكلم انا تحت امركم\nشغلي ${PORT}`,
+`اهلا ${b.name}\nانا أسامة ربيع مهندس برمجيات بساعد البراندات تبيع اونلاين بسرعة اكبر\nشوفت ${b.hook} وحبيت اقدم لكم فكرة\nعملت متجر تجريبي لكم تقدروا تتصفحوه\n${u}\nاقدر اطوره لمتجر كامل او تطبيق موبايل واظبط لكم اوتوميشن للطلبات والردود\nلو مهتمين ابعت لكم التفاصيل\nاعمالي ${PORT}`,
+`مساء الخير ${b.name}\nانا المهندس أسامة ربيع بعمل مواقع وتطبيقات ومتاجر للبراندات\nبعد ما شفت ${b.hook} جهزت لكم تصور لمتجر خاص بيكم\n${u}\nممكن نخليه متجر حقيقي بدومين البراند وطلبات على واتساب ونظام رد اوتوماتيك يوفر عليكم وقت\nلو حابين اشرح لكم الفكرة بالتفصيل قولوا لي\nنماذج من شغلي ${PORT}`][v]}
+const wa=b=>`https://wa.me/${b.number}?text=${encodeURIComponent(msg(b))}`;
+function el(t,a={},...k){const e=document.createElement(t);for(const[x,y]of Object.entries(a)){if(x==='class')e.className=y;else if(x.startsWith('on'))e.addEventListener(x.slice(2),y);else e.setAttribute(x,y)}k.flat().forEach(c=>e.append(c));return e}
+function render(){
+ const done=brands.filter(b=>contacted[b.slug]).length;
+ document.getElementById('count').textContent=`تم التواصل ${done} من ${brands.length}، فاضل ${brands.length-done}`;
+ const f=document.getElementById('filters');f.replaceChildren(...[['all',`الكل (${brands.length})`],['todo',`لسه (${brands.length-done})`],['done',`تم التواصل (${done})`]].map(([k,l])=>el('button',{class:filter===k?'on':'',onclick:()=>{filter=k;render()}},l)));
+ const l=document.getElementById('list');l.replaceChildren(...brands.filter(b=>filter==='all'||(filter==='done')===!!contacted[b.slug]).map(b=>{
+  const d=contacted[b.slug];
+  const acts=el('div',{class:'row'},
+   el('a',{class:'btn wa'+(d?' again':''),href:wa(b),target:'_blank',rel:'noopener'},d?'واتساب (اتبعتله قبل كده)':'ابعت واتساب'),
+   d?(undo[b.slug]?[el('button',{onclick:()=>{delete contacted[b.slug];delete undo[b.slug];save();render()}},'اه الغي العلامة'),el('button',{onclick:()=>{delete undo[b.slug];render()}},'لا')]:el('button',{onclick:()=>{undo[b.slug]=1;render()}},'تراجع'))
+    :el('button',{onclick:()=>{contacted[b.slug]=today();save();render()}},'تم التواصل'));
+  return el('div',{class:'card'+(d?' done':'')},
+   el('div',{class:'top'},el('div',{},el('div',{class:'name'},b.name),el('a',{class:'store',href:url(b),target:'_blank',rel:'noopener'},'فتح المتجر')),el('span',{class:'pill'+(d?'':' todo')},d?'تم التواصل '+d:'لسه')),
+   acts,
+   el('button',{class:'link',onclick:()=>{open[b.slug]=!open[b.slug];render()}},open[b.slug]?'اخفي الرسالة':'شوف الرسالة'),
+   open[b.slug]?el('div',{},el('pre',{},msg(b)),el('button',{onclick:e=>navigator.clipboard.writeText(msg(b)).then(()=>e.target.textContent='اتنسخت')},'انسخ الرسالة')):'');
+ }));
+ document.getElementById('exp').textContent=JSON.stringify(contacted);
+}
+document.getElementById('cp').onclick=e=>navigator.clipboard.writeText(JSON.stringify(contacted)).then(()=>e.target.textContent='اتنسخ');
+document.getElementById('doimp').onclick=()=>{const m=document.getElementById('impmsg');try{const v=JSON.parse(document.getElementById('imp').value);if(!v||typeof v!=='object'||Array.isArray(v))throw 0;let n=0;for(const k in v)if(typeof v[k]==='string'){contacted[k]=v[k];n++}save();m.textContent='اتضاف '+n+' براند';document.getElementById('imp').value='';render()}catch(e){m.textContent='النص مش صحيح'}};
+fetch('brands.json?'+Date.now()).then(r=>r.json()).then(j=>{brands=j.filter(b=>b.number);render()}).catch(()=>{document.getElementById('count').textContent='مقدرتش اجيب قائمة البراندات'});
+</script></body></html>
