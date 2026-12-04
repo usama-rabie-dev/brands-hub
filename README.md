@@ -1,0 +1,1 @@
+Brands hub (static). Add a store: append {slug,name,number,hook,added} to brands.json (number = brand's real WhatsApp, digits with country code; no number = do not add). index.html reads brands.json at load. Contacted marks live in the visitor's browser localStorage.
