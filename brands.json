@@ -403,5 +403,14 @@
   "added": "2026-12-05",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "neroast-store",
+  "name": "نيروست",
+  "number": "97451799937",
+  "hook": "قهوة مختصة من قطر",
+  "added": "2026-12-05",
+  "wa_confirmed": false,
+  "wa_source": "contact_page_phone"
  }
 ]
