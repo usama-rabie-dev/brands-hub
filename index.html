@@ -17,7 +17,6 @@ button.on,.btn.wa{background:#251f21;color:#fff;border-color:#251f21}
 .card.done{background:var(--raised)}
 .top{display:flex;justify-content:space-between;gap:8px}.name{font-weight:600;font-size:17px}
 .pill{font-size:12px;color:var(--teal);font-weight:600}.pill.todo{color:var(--ink2)}
-.wanote{font-size:12px;color:#9a6b00;background:#fff6e0;border:1px solid #f0d79a;border-radius:8px;padding:4px 8px;margin-top:6px;display:inline-block}
 .row{display:flex;flex-wrap:wrap;gap:8px}
 a.store{color:var(--ink);font-size:14px}
 pre{white-space:pre-wrap;word-break:break-word;background:var(--raised);padding:12px;border-radius:8px;font:inherit;font-size:13px;margin:0 0 8px}
@@ -57,14 +56,12 @@ function render(){
  const f=document.getElementById('filters');f.replaceChildren(...[['all',`الكل (${brands.length})`],['todo',`لسه (${brands.length-done})`],['done',`تم التواصل (${done})`]].map(([k,l])=>el('button',{class:filter===k?'on':'',onclick:()=>{filter=k;render()}},l)));
  const l=document.getElementById('list');l.replaceChildren(...brands.filter(b=>filter==='all'||(filter==='done')===!!contacted[b.slug]).map(b=>{
   const d=contacted[b.slug];
-  const warn=b.wa_confirmed===false?el('div',{class:'wanote',title:'الرقم مأخوذ من صفحة التواصل على موقعهم، مش من لينك واتساب. اتأكد قبل الإرسال.'},'⚠ الرقم مش متأكد إنه واتساب'):'';
   const acts=el('div',{class:'row'},
    el('a',{class:'btn wa'+(d?' again':''),href:wa(b),target:'_blank',rel:'noopener'},d?'واتساب (اتبعتله قبل كده)':'ابعت واتساب'),
    d?(undo[b.slug]?[el('button',{onclick:()=>{delete contacted[b.slug];delete undo[b.slug];save();render()}},'اه الغي العلامة'),el('button',{onclick:()=>{delete undo[b.slug];render()}},'لا')]:el('button',{onclick:()=>{undo[b.slug]=1;render()}},'تراجع'))
     :el('button',{onclick:()=>{contacted[b.slug]=today();save();render()}},'تم التواصل'));
   return el('div',{class:'card'+(d?' done':'')},
    el('div',{class:'top'},el('div',{},el('div',{class:'name'},b.name),el('a',{class:'store',href:url(b),target:'_blank',rel:'noopener'},'فتح المتجر')),el('span',{class:'pill'+(d?'':' todo')},d?'تم التواصل '+d:'لسه')),
-   warn,
    acts,
    el('button',{class:'link',onclick:()=>{open[b.slug]=!open[b.slug];render()}},open[b.slug]?'اخفي الرسالة':'شوف الرسالة'),
    open[b.slug]?el('div',{},el('pre',{},msg(b)),el('button',{onclick:e=>navigator.clipboard.writeText(msg(b)).then(()=>e.target.textContent='اتنسخت')},'انسخ الرسالة')):'');
