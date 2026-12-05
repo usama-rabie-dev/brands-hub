@@ -4,307 +4,395 @@
   "name": "عباي",
   "number": "971559353227",
   "hook": "تشكيلة عباياتكم العصرية",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "abayat-store",
   "name": "مصممة مراييل",
   "number": "966572253740",
   "hook": "عبايات وهوديات المراييل اللي بتتفصل بالاسم",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "al-abat-store",
   "name": "العباة",
   "number": "97450064640",
   "hook": "عبايات قطرية بتفاصيل مشغولة",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "alsultanoglu-store",
   "name": "السلطان أوغلو",
   "number": "971567530003",
   "hook": "حلوياتكم الشرقية بالسمن والفستق الحلبي",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "amber-line-store",
   "name": "أمبر لاين",
   "number": "97450030093",
   "hook": "عبايات وفساتين بتفاصيل دانتيل وتطريز",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "asiancollection-store",
   "name": "آسيان كوليكشن",
   "number": "96599061403",
   "hook": "متجركم وتنوع منتجاتكم في الكويت",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "coudre-store",
   "name": "كودر",
   "number": "97433897171",
   "hook": "عبايات وجلابيات من قطر",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "dal-store",
   "name": "دال",
   "number": "966570180800",
   "hook": "عبايات وقفاطين دال المطرزة",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "evergreen-store",
   "name": "إيفرجرين أورجانيكس",
   "number": "97433964245",
   "hook": "اكلكم العضوي النباتي في قطر",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "flair-store",
   "name": "فلير باي سال",
   "number": "971568345643",
   "hook": "عبايات وحجاب فلير باي سال",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "gahwa-store",
   "name": "قهوة دوت كو",
   "number": "97334448585",
   "hook": "قهوتكم المختصة وحبوب السنجل أوريجين والكبسولات",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "ghunnah-store",
   "name": "غُنه",
   "number": "966500427444",
   "hook": "عباءات غنه بالبساطة والاناقة",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "halfmillion-store",
   "name": "هاف مليون",
   "number": "966920016232",
   "hook": "قهوتكم المختصة وجودتها",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "hanah-store",
   "name": "هنا شوكولاتة",
   "number": "971585550220",
   "hook": "شوكولاتة مصنع دبي وحلوياتهم",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "hannah-store",
   "name": "هانَه",
   "number": "966507156677",
   "hook": "ازياء هانه السعودية العملية والانيقة",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "jamr-al-oud",
   "name": "Jamr Al Oud",
   "number": "971568573683",
   "hook": "العطور والعود والبخور وبوكسات الهدايا",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "kabab-store",
   "name": "كباب بلانت",
   "number": "96879741185",
   "hook": "مطعمكم الايراني في مسقط",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "kharayf-store",
   "name": "خريف",
   "number": "971562228841",
   "hook": "تمور ليوا والشوكولاتة والهدايا المغلفة",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "lanero-store",
   "name": "لا نيرو",
   "number": "971502302721",
   "hook": "عبايات وفساتين لا نيرو بالتفصيل",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "lee-chocolate-store",
   "name": "لي شوكولا",
   "number": "97439944335",
   "hook": "شوكولاتة فاخرة وصواني وبوكسات هدايا من ١٩٤٧",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "lgymat-store",
   "name": "لقيمات ورقاق",
   "number": "971503711666",
   "hook": "الفوايل والصواني وخدمة الضيافة",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "luvf-store",
   "name": "لوف",
   "number": "96522273732",
   "hook": "خطط أكل وسناكس صحية بتتوصل يوميًا في الكويت",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "mamma-store",
   "name": "مما روتي",
   "number": "96893360321",
   "hook": "مطبخكم الهندي في مسقط",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "muchmore-store",
   "name": "ماتش مور",
   "number": "96560066347",
   "hook": "تصاميمكم ومجموعاتكم الجديدة",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "muhajeerah-store",
   "name": "مهاجيرة",
   "number": "971566403015",
   "hook": "عبايات مهاجيرة وتفاصيلها التراثية",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "munch-store",
   "name": "منش بيكري",
   "number": "966920015010",
   "hook": "الكيك والكوكيز والكب كيك",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "nishida-store",
   "name": "نيشيدا شاهين",
   "number": "971564676529",
   "hook": "عبايات وفساتين نيشيدا شاهين",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "omanjewellery-store",
   "name": "مجوهرات عمان",
   "number": "96893708669",
   "hook": "تصاميم الذهب والمجوهرات",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "qaha-roastery",
   "name": "محمصة قها",
   "number": "966500307945",
   "hook": "قهوتكم المختصة وادوات التحضير",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "raiabayat-store",
   "name": "راي عبايات",
   "number": "966501911286",
   "hook": "عبايات راي الانيقة والمحتشمة",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "suwailem-gifts",
   "name": "دكان السويلم للهدايا",
   "number": "966549594255",
   "hook": "الهدايا والتحف والتوزيعات والمباخر",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "sweetzerland-store",
   "name": "سويتزرلاند",
   "number": "96598859785",
   "hook": "شوكولاتة عضوية معتمدة مصنوعة يدويًا في الكويت",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "toys4u-store",
   "name": "تويز فور يو",
   "number": "96594421143",
   "hook": "الالعاب التعليمية والدمى والسيارات",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "uellow-store",
   "name": "يلو دوت كوم",
   "number": "96597170939",
   "hook": "الاجهزة والاكسسوارات والعطور",
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "vivel-store",
   "name": "فيفل قطر",
   "number": "97471714198",
   "hook": "حلويات وشوكولاتة فاخرة وتمور وسلال هدايا في الدوحة",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "zen-store",
   "name": "زين فود",
   "number": "97460005468",
   "hook": "المنيو الصحي بتاعكم في قطر",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "wa_confirmed": false,
+  "wa_source": "unverified"
  },
  {
   "slug": "zoy-store",
   "name": "زوي",
   "number": "96596008938",
   "hook": "فساتين وأطقم من الكويت",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "zungoor-store",
   "name": "زنجور",
   "number": "97431392209",
   "hook": "فساتين وتصميم خاص من قطر",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  },
  {
   "slug": "mayl-store",
   "name": "مايل",
   "number": "966509853601",
   "hook": "عبايات بتصميم هادي من الرياض",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": false,
+  "wa_source": "contact_page_phone"
  },
  {
   "slug": "hannah-sa-store",
   "name": "هانَه",
   "number": "966957855103",
   "hook": "ملابس نسائية أنيقة وعملية من السعودية",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": false,
+  "wa_source": "contact_page_phone"
  },
  {
   "slug": "daphne-store",
   "name": "دافني",
   "number": "966557440621",
   "hook": "عبايات كوتور فاخرة من السعودية",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": false,
+  "wa_source": "contact_page_phone"
  },
  {
   "slug": "aureva-store",
   "name": "أوريفا",
   "number": "96599516649",
   "hook": "أزياء نسائية فاخرة من الكويت",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": false,
+  "wa_source": "contact_page_phone"
  },
  {
   "slug": "three-coffee-store",
   "name": "ثري كوفي",
   "number": "971585963958",
   "hook": "قهوة مختصة من دبي",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": false,
+  "wa_source": "contact_page_phone"
  },
  {
   "slug": "laperla-store",
   "name": "لابيرلا",
   "number": "96598900137",
   "hook": "عبايات عملية ورسمية من الكويت",
-  "added": "2026-12-05"
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
