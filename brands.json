@@ -106,5 +106,14 @@
   "added": "2026-12-05",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "ark-store",
+  "name": "آرك",
+  "number": "96550300479",
+  "hook": "قهوة مختصة وشاي وحلويات من الكويت",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
