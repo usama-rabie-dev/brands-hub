@@ -124,5 +124,32 @@
   "added": "2026-12-06",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "crafty-hive-store",
+  "name": "كرافتي هايف",
+  "number": "97333986017",
+  "hook": "عطور وعناية من البحرين",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "bling-abayas-store",
+  "name": "بلينق عبايات",
+  "number": "97366615100",
+  "hook": "عبايات بحرينية بخامات فخمة",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "one-avenue-store",
+  "name": "ون أفينيو",
+  "number": "96596729891",
+  "hook": "أزياء نسائية من الكويت",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
