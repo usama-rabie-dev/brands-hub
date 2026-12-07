@@ -205,5 +205,14 @@
     "added": "2026-12-07",
     "wa_confirmed": true,
     "wa_source": "site_text"
+  },
+  {
+    "slug": "roastado-store",
+    "name": "روستادو",
+    "number": "974555016177",
+    "hook": "قهوة مختصة ومعدات باريستا في قطر",
+    "added": "2026-12-07",
+    "wa_confirmed": true,
+    "wa_source": "site_text"
   }
 ]
