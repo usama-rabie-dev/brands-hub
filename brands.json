@@ -169,5 +169,32 @@
     "added": "2026-12-06",
     "wa_confirmed": true,
     "wa_source": "site_whatsapp"
+  },
+  {
+    "slug": "joy-chocolate-store",
+    "name": "جوي شوكولا",
+    "number": "966553222555",
+    "hook": "شوكولاتة فاخرة وهدايا من الرياض",
+    "added": "2026-12-07",
+    "wa_confirmed": true,
+    "wa_source": "wa_link"
+  },
+  {
+    "slug": "mood-espresso-store",
+    "name": "مود إسبريسو",
+    "number": "971527016501",
+    "hook": "كبسولات وقهوة وأجهزة إسبريسو من الإمارات",
+    "added": "2026-12-07",
+    "wa_confirmed": true,
+    "wa_source": "wa_link"
+  },
+  {
+    "slug": "sheera-lateen-store",
+    "name": "شيرة لاتين",
+    "number": "966543448405",
+    "hook": "حلويات وكيك طازة من جدة",
+    "added": "2026-12-07",
+    "wa_confirmed": true,
+    "wa_source": "wa_link"
   }
 ]
