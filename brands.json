@@ -1,236 +1,245 @@
 [
-  {
-    "slug": "al-abat-store",
-    "name": "العباة",
-    "number": "97450064640",
-    "hook": "عبايات قطرية بتفاصيل مشغولة",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "amber-line-store",
-    "name": "أمبر لاين",
-    "number": "97450030093",
-    "hook": "عبايات وفساتين بتفاصيل دانتيل وتطريز",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "coudre-store",
-    "name": "كودر",
-    "number": "97433897171",
-    "hook": "عبايات وجلابيات من قطر",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "hanah-store",
-    "name": "هنا شوكولاتة",
-    "number": "971585550220",
-    "hook": "شوكولاتة مصنع دبي وحلوياتهم",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "lee-chocolate-store",
-    "name": "لي شوكولا",
-    "number": "97439944335",
-    "hook": "شوكولاتة فاخرة وصواني وبوكسات هدايا من ١٩٤٧",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "luvf-store",
-    "name": "لوف",
-    "number": "96522273732",
-    "hook": "خطط أكل وسناكس صحية بتتوصل يوميًا في الكويت",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "sweetzerland-store",
-    "name": "سويتزرلاند",
-    "number": "96598859785",
-    "hook": "شوكولاتة عضوية معتمدة مصنوعة يدويًا في الكويت",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "vivel-store",
-    "name": "فيفل قطر",
-    "number": "97471714198",
-    "hook": "حلويات وشوكولاتة فاخرة وتمور وسلال هدايا في الدوحة",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "zoy-store",
-    "name": "زوي",
-    "number": "96596008938",
-    "hook": "فساتين وأطقم من الكويت",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "zungoor-store",
-    "name": "زنجور",
-    "number": "97431392209",
-    "hook": "فساتين وتصميم خاص من قطر",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "laperla-store",
-    "name": "لابيرلا",
-    "number": "96598900137",
-    "hook": "عبايات عملية ورسمية من الكويت",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "grain-roastery-store",
-    "name": "غراين",
-    "number": "97477624217",
-    "hook": "قهوة مختصة من قطر",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "ark-store",
-    "name": "آرك",
-    "number": "96550300479",
-    "hook": "قهوة مختصة وشاي وحلويات من الكويت",
-    "added": "2026-12-05",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "khaneh-store",
-    "name": "خانه",
-    "number": "96599487370",
-    "hook": "ديكور منزلي يدوي من الكويت",
-    "added": "2026-12-06",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "crafty-hive-store",
-    "name": "كرافتي هايف",
-    "number": "97333986017",
-    "hook": "عطور وعناية من البحرين",
-    "added": "2026-12-06",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "bling-abayas-store",
-    "name": "بلينق عبايات",
-    "number": "97366615100",
-    "hook": "عبايات بحرينية بخامات فخمة",
-    "added": "2026-12-06",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "one-avenue-store",
-    "name": "ون أفينيو",
-    "number": "96596729891",
-    "hook": "أزياء نسائية من الكويت",
-    "added": "2026-12-06",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "the-daily-me-store",
-    "name": "ذا ديلي مي",
-    "number": "971586968006",
-    "hook": "عناية بالبشرة مخصصة من الإمارات",
-    "added": "2026-12-06",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "taibah-gifts-store",
-    "name": "هدايا طيبة",
-    "number": "966535137779",
-    "hook": "مصاحف وسجاد مصلى وهدايا الحرمين",
-    "added": "2026-12-06",
-    "wa_confirmed": true,
-    "wa_source": "site_whatsapp"
-  },
-  {
-    "slug": "joy-chocolate-store",
-    "name": "جوي شوكولا",
-    "number": "966553222555",
-    "hook": "شوكولاتة فاخرة وهدايا من الرياض",
-    "added": "2026-12-07",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "mood-espresso-store",
-    "name": "مود إسبريسو",
-    "number": "971527016501",
-    "hook": "كبسولات وقهوة وأجهزة إسبريسو من الإمارات",
-    "added": "2026-12-07",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "sheera-lateen-store",
-    "name": "شيرة لاتين",
-    "number": "966543448405",
-    "hook": "حلويات وكيك طازة من جدة",
-    "added": "2026-12-07",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "flatwhite-qa-store",
-    "name": "فلات وايت",
-    "number": "97477675406",
-    "hook": "قهوة مختصة قطرية وحبوب سينجل أوريجن",
-    "added": "2026-12-07",
-    "wa_confirmed": true,
-    "wa_source": "site_text"
-  },
-  {
-    "slug": "roastado-store",
-    "name": "روستادو",
-    "number": "974555016177",
-    "hook": "قهوة مختصة ومعدات باريستا في قطر",
-    "added": "2026-12-07",
-    "wa_confirmed": true,
-    "wa_source": "site_text"
-  },
-  {
-    "slug": "bunista-store",
-    "name": "بونيستا",
-    "number": "966553033783",
-    "hook": "قهوة مختصة سعودية ومنتجات إنفيوزد",
-    "added": "2026-12-08",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  },
-  {
-    "slug": "eskava-store",
-    "name": "إسكافا",
-    "number": "966534949983",
-    "hook": "قهوة مختصة سعودية وأظرف سريعة التحضير",
-    "added": "2026-12-08",
-    "wa_confirmed": true,
-    "wa_source": "wa_link"
-  }
+ {
+  "slug": "al-abat-store",
+  "name": "العباة",
+  "number": "97450064640",
+  "hook": "عبايات قطرية بتفاصيل مشغولة",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "amber-line-store",
+  "name": "أمبر لاين",
+  "number": "97450030093",
+  "hook": "عبايات وفساتين بتفاصيل دانتيل وتطريز",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "coudre-store",
+  "name": "كودر",
+  "number": "97433897171",
+  "hook": "عبايات وجلابيات من قطر",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "hanah-store",
+  "name": "هنا شوكولاتة",
+  "number": "971585550220",
+  "hook": "شوكولاتة مصنع دبي وحلوياتهم",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "lee-chocolate-store",
+  "name": "لي شوكولا",
+  "number": "97439944335",
+  "hook": "شوكولاتة فاخرة وصواني وبوكسات هدايا من ١٩٤٧",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "luvf-store",
+  "name": "لوف",
+  "number": "96522273732",
+  "hook": "خطط أكل وسناكس صحية بتتوصل يوميًا في الكويت",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "sweetzerland-store",
+  "name": "سويتزرلاند",
+  "number": "96598859785",
+  "hook": "شوكولاتة عضوية معتمدة مصنوعة يدويًا في الكويت",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "vivel-store",
+  "name": "فيفل قطر",
+  "number": "97471714198",
+  "hook": "حلويات وشوكولاتة فاخرة وتمور وسلال هدايا في الدوحة",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "zoy-store",
+  "name": "زوي",
+  "number": "96596008938",
+  "hook": "فساتين وأطقم من الكويت",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "zungoor-store",
+  "name": "زنجور",
+  "number": "97431392209",
+  "hook": "فساتين وتصميم خاص من قطر",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "laperla-store",
+  "name": "لابيرلا",
+  "number": "96598900137",
+  "hook": "عبايات عملية ورسمية من الكويت",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "grain-roastery-store",
+  "name": "غراين",
+  "number": "97477624217",
+  "hook": "قهوة مختصة من قطر",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "ark-store",
+  "name": "آرك",
+  "number": "96550300479",
+  "hook": "قهوة مختصة وشاي وحلويات من الكويت",
+  "added": "2026-12-05",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "khaneh-store",
+  "name": "خانه",
+  "number": "96599487370",
+  "hook": "ديكور منزلي يدوي من الكويت",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "crafty-hive-store",
+  "name": "كرافتي هايف",
+  "number": "97333986017",
+  "hook": "عطور وعناية من البحرين",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "bling-abayas-store",
+  "name": "بلينق عبايات",
+  "number": "97366615100",
+  "hook": "عبايات بحرينية بخامات فخمة",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "one-avenue-store",
+  "name": "ون أفينيو",
+  "number": "96596729891",
+  "hook": "أزياء نسائية من الكويت",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "the-daily-me-store",
+  "name": "ذا ديلي مي",
+  "number": "971586968006",
+  "hook": "عناية بالبشرة مخصصة من الإمارات",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "taibah-gifts-store",
+  "name": "هدايا طيبة",
+  "number": "966535137779",
+  "hook": "مصاحف وسجاد مصلى وهدايا الحرمين",
+  "added": "2026-12-06",
+  "wa_confirmed": true,
+  "wa_source": "site_whatsapp"
+ },
+ {
+  "slug": "joy-chocolate-store",
+  "name": "جوي شوكولا",
+  "number": "966553222555",
+  "hook": "شوكولاتة فاخرة وهدايا من الرياض",
+  "added": "2026-12-07",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "mood-espresso-store",
+  "name": "مود إسبريسو",
+  "number": "971527016501",
+  "hook": "كبسولات وقهوة وأجهزة إسبريسو من الإمارات",
+  "added": "2026-12-07",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "sheera-lateen-store",
+  "name": "شيرة لاتين",
+  "number": "966543448405",
+  "hook": "حلويات وكيك طازة من جدة",
+  "added": "2026-12-07",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "flatwhite-qa-store",
+  "name": "فلات وايت",
+  "number": "97477675406",
+  "hook": "قهوة مختصة قطرية وحبوب سينجل أوريجن",
+  "added": "2026-12-07",
+  "wa_confirmed": true,
+  "wa_source": "site_text"
+ },
+ {
+  "slug": "roastado-store",
+  "name": "روستادو",
+  "number": "974555016177",
+  "hook": "قهوة مختصة ومعدات باريستا في قطر",
+  "added": "2026-12-07",
+  "wa_confirmed": true,
+  "wa_source": "site_text"
+ },
+ {
+  "slug": "bunista-store",
+  "name": "بونيستا",
+  "number": "966553033783",
+  "hook": "قهوة مختصة سعودية ومنتجات إنفيوزد",
+  "added": "2026-12-08",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "eskava-store",
+  "name": "إسكافا",
+  "number": "966534949983",
+  "hook": "قهوة مختصة سعودية وأظرف سريعة التحضير",
+  "added": "2026-12-08",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "kawther-abaya-store",
+  "name": "كوثر عباية",
+  "number": "96555632123",
+  "hook": "عبايات وشيالات بتصميم كويتي",
+  "added": "2026-12-09",
+  "wa_confirmed": true,
+  "wa_source": "site_link"
+ }
 ]
