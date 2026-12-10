@@ -241,5 +241,14 @@
   "added": "2026-12-09",
   "wa_confirmed": true,
   "wa_source": "site_link"
+ },
+ {
+  "slug": "jebla-roasters-store",
+  "name": "جِبلة",
+  "number": "96597427835",
+  "hook": "قهوة مختصة بتحميص خاص",
+  "added": "2026-12-10",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
