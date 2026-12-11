@@ -259,5 +259,23 @@
   "added": "2026-12-10",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "henzadem-store",
+  "name": "هنزادم",
+  "number": "96594988443",
+  "hook": "بادز وسيرومات عناية بالبشرة",
+  "added": "2026-12-11",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "nofa-store",
+  "name": "نوفا",
+  "number": "96555011353",
+  "hook": "عناية بالبشرة من ماركات كورية",
+  "added": "2026-12-11",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
