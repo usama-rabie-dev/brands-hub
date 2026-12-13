@@ -286,5 +286,32 @@
   "added": "2026-12-12",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "baitishk-store",
+  "name": "بيتِشك",
+  "number": "96597529435",
+  "hook": "أدوات منزلية وتنظيم وهدايا",
+  "added": "2026-12-13",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "schokorize-store",
+  "name": "شوكورايز",
+  "number": "971504030538",
+  "hook": "شوكولاتة وعلب هدايا",
+  "added": "2026-12-13",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "forrey-galland-store",
+  "name": "فوري آند جالاند",
+  "number": "971564347914",
+  "hook": "شوكولاتة فاخرة ومكسرات مغطاة",
+  "added": "2026-12-13",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
