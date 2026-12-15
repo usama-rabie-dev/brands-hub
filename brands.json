@@ -322,5 +322,23 @@
   "added": "2026-12-13",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "ktime-watches-store",
+  "name": "كيه تايم",
+  "number": "96565714100",
+  "hook": "ساعات كاجوال ورياضية وتخصيص",
+  "added": "2026-12-15",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "right-dose-store",
+  "name": "رايت دوز",
+  "number": "971561455480",
+  "hook": "مكملات وبروتين وسناكس صحية",
+  "added": "2026-12-15",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
