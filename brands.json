@@ -340,5 +340,32 @@
   "added": "2026-12-15",
   "wa_confirmed": true,
   "wa_source": "wa_link"
+ },
+ {
+  "slug": "history-roastery-store",
+  "name": "هيستوري",
+  "number": "96522280891",
+  "hook": "قهوة مختصة وأدوات تحضير",
+  "added": "2026-12-16",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "qatari-abaya-store",
+  "name": "قطرية عبايا",
+  "number": "97450696019",
+  "hook": "عبايات بتفاصيل خليجية",
+  "added": "2026-12-16",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
+ },
+ {
+  "slug": "dary-abaya-store",
+  "name": "داري",
+  "number": "97450007510",
+  "hook": "عبايات بتصميمات خليجية",
+  "added": "2026-12-16",
+  "wa_confirmed": true,
+  "wa_source": "wa_link"
  }
 ]
